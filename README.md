@@ -9,3 +9,5 @@ git clone https://github.com/username/week2-git-task.git
 ## Technologies
 - Git
 - GitHub# week-2-git-task
+
+- completed
